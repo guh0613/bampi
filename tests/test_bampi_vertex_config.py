@@ -30,7 +30,7 @@ def _manager(tmp_path: Path, *, model_id: str = "gemini-4-argon", **values) -> G
 
 @pytest.mark.parametrize("api", ["auto", "google-vertex"])
 @pytest.mark.parametrize("model_id", [
-    "gemini-4-hydrogen", "gemini-4-carbon", "gemini-4-argon",
+    "gemini-4-neon", "gemini-4-hydrogen", "gemini-4-carbon", "gemini-4-argon",
     "gemini-3.8-flash", "gemini-3.7-flash",
     "gemini-3.6-flash", "gemini-3.5-flash-lite",
 ])
@@ -68,7 +68,7 @@ async def test_vertex_express_uses_its_own_key(tmp_path: Path, monkeypatch):
 
 
 @pytest.mark.parametrize("model_id", [
-    "gemini-4-hydrogen", "gemini-4-carbon", "gemini-4-argon",
+    "gemini-4-neon", "gemini-4-hydrogen", "gemini-4-carbon", "gemini-4-argon",
     "gemini-3.8-flash", "gemini-3.7-flash",
     "gemini-3.6-flash", "gemini-3.5-flash-lite",
 ])
